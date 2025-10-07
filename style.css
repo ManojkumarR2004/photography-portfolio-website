@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: rgb(12, 25, 38);
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+}
+header h1{
+    color: white;
+    margin-left: 20px;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    margin-right: 20px;
+}
+nav ul li{
+    margin: 0 15px;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+.hero{
+    background-image: url(banner.jpeg);
+    background-size: cover;
+    background-position: center;
+    height: 670px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+.hero h2{
+    font-size: 50px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px black;
+}
+.hero .work{
+    background-color: rgb(12, 25, 38);
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 20px;
+    border-radius: 5px;
+}
+.hero .work:hover{
+    background-color: white;
+    color: rgb(12, 25, 38);
+}
+#mygallery{
+    padding: 50px;
+    text-align: center;
+    background: linear-gradient(rgb(12, 25, 38),rgb(15, 41, 66),rgb(12, 25, 38));
+}
+#mygallery h1{
+    color: white;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+.gallery img{
+    padding: 20px;
+    width: 300px;
+    height: 400px;
+    border-radius: 10px;
+}
+#about{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+    background-color: rgb(12, 25, 38);
+    color: white;
+    text-align: center;
+}
+.myimg img{
+    width: 300px;
+    height: 400px;
+    border-radius: 10px;
+}
+#about .bio{
+    max-width: 600px;
+}
+#about .bio h1{
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+#about .bio p{
+    font-size: 18px;
+    line-height: 1.6;
+}
+footer{
+    background-color: rgb(12, 25, 38);
+    color: white;
+    text-align: center;
+    padding: 20px;  
+}
